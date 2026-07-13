@@ -1,0 +1,1062 @@
+{
+  "source_pages": 285,
+  "entry_content_pages": 277,
+  "excluded_preface_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "source_verse_passages": 173,
+  "json_entries": 173,
+  "sequential_ids": true,
+  "schema_valid": true,
+  "empty_reflections": [],
+  "weak_reference_matches": [],
+  "all_passages_included": true,
+  "verification_passed": true,
+  "matches": [
+    {
+      "id": 1,
+      "page": 9,
+      "verse_key": "6:90",
+      "score": 1.0
+    },
+    {
+      "id": 2,
+      "page": 10,
+      "verse_key": "4:164",
+      "score": 1.0
+    },
+    {
+      "id": 3,
+      "page": 11,
+      "verse_key": "11:114",
+      "score": 1.0
+    },
+    {
+      "id": 4,
+      "page": 12,
+      "verse_key": "75:14",
+      "score": 1.0
+    },
+    {
+      "id": 5,
+      "page": 15,
+      "verse_key": "14:34",
+      "score": 1.0
+    },
+    {
+      "id": 6,
+      "page": 16,
+      "verse_key": "68:32",
+      "score": 1.0
+    },
+    {
+      "id": 7,
+      "page": 17,
+      "verse_key": "7:21",
+      "score": 1.0
+    },
+    {
+      "id": 8,
+      "page": 18,
+      "verse_key": "3:133",
+      "score": 1.0
+    },
+    {
+      "id": 9,
+      "page": 19,
+      "verse_key": "21:35",
+      "score": 1.0
+    },
+    {
+      "id": 10,
+      "page": 20,
+      "verse_key": "2:45",
+      "score": 1.0
+    },
+    {
+      "id": 11,
+      "page": 22,
+      "verse_key": "19:7",
+      "score": 1.0
+    },
+    {
+      "id": 12,
+      "page": 23,
+      "verse_key": "16:29",
+      "score": 1.0
+    },
+    {
+      "id": 13,
+      "page": 24,
+      "verse_key": "20:111",
+      "score": 1.0
+    },
+    {
+      "id": 14,
+      "page": 25,
+      "verse_key": "74:23",
+      "score": 1.0
+    },
+    {
+      "id": 15,
+      "page": 26,
+      "verse_key": "5:8",
+      "score": 1.0
+    },
+    {
+      "id": 16,
+      "page": 27,
+      "verse_key": "75:22,75:23",
+      "score": 1.0
+    },
+    {
+      "id": 17,
+      "page": 28,
+      "verse_key": "9:92",
+      "score": 1.0
+    },
+    {
+      "id": 18,
+      "page": 29,
+      "verse_key": "24:22",
+      "score": 1.0
+    },
+    {
+      "id": 19,
+      "page": 30,
+      "verse_key": "37:102",
+      "score": 1.0
+    },
+    {
+      "id": 20,
+      "page": 31,
+      "verse_key": "25:23",
+      "score": 1.0
+    },
+    {
+      "id": 21,
+      "page": 32,
+      "verse_key": "24:31",
+      "score": 0.9876543209876543
+    },
+    {
+      "id": 22,
+      "page": 33,
+      "verse_key": "28:9",
+      "score": 1.0
+    },
+    {
+      "id": 23,
+      "page": 34,
+      "verse_key": "29:63",
+      "score": 1.0
+    },
+    {
+      "id": 24,
+      "page": 35,
+      "verse_key": "68:10,68:11",
+      "score": 1.0
+    },
+    {
+      "id": 25,
+      "page": 36,
+      "verse_key": "2:34",
+      "score": 1.0
+    },
+    {
+      "id": 26,
+      "page": 37,
+      "verse_key": "31:18",
+      "score": 1.0
+    },
+    {
+      "id": 27,
+      "page": 38,
+      "verse_key": "31:17",
+      "score": 1.0
+    },
+    {
+      "id": 28,
+      "page": 39,
+      "verse_key": "31:18",
+      "score": 1.0
+    },
+    {
+      "id": 29,
+      "page": 40,
+      "verse_key": "50:18",
+      "score": 1.0
+    },
+    {
+      "id": 30,
+      "page": 41,
+      "verse_key": "65:1",
+      "score": 1.0
+    },
+    {
+      "id": 31,
+      "page": 42,
+      "verse_key": "12:4",
+      "score": 1.0
+    },
+    {
+      "id": 32,
+      "page": 43,
+      "verse_key": "19:4",
+      "score": 1.0
+    },
+    {
+      "id": 33,
+      "page": 44,
+      "verse_key": "58:11",
+      "score": 1.0
+    },
+    {
+      "id": 34,
+      "page": 45,
+      "verse_key": "19:95",
+      "score": 1.0
+    },
+    {
+      "id": 35,
+      "page": 46,
+      "verse_key": "7:10,23:78,32:9,67:23",
+      "score": 1.0
+    },
+    {
+      "id": 36,
+      "page": 47,
+      "verse_key": "84:19",
+      "score": 1.0
+    },
+    {
+      "id": 37,
+      "page": 48,
+      "verse_key": "11:43",
+      "score": 1.0
+    },
+    {
+      "id": 38,
+      "page": 49,
+      "verse_key": "19:31",
+      "score": 1.0
+    },
+    {
+      "id": 39,
+      "page": 50,
+      "verse_key": "51:29",
+      "score": 1.0
+    },
+    {
+      "id": 40,
+      "page": 51,
+      "verse_key": "16:71",
+      "score": 1.0
+    },
+    {
+      "id": 41,
+      "page": 52,
+      "verse_key": "19:12",
+      "score": 1.0
+    },
+    {
+      "id": 42,
+      "page": 53,
+      "verse_key": "18:46",
+      "score": 1.0
+    },
+    {
+      "id": 43,
+      "page": 54,
+      "verse_key": "24:11",
+      "score": 1.0
+    },
+    {
+      "id": 44,
+      "page": 55,
+      "verse_key": "32:5",
+      "score": 1.0
+    },
+    {
+      "id": 45,
+      "page": 56,
+      "verse_key": "50:32",
+      "score": 1.0
+    },
+    {
+      "id": 46,
+      "page": 59,
+      "verse_key": "19:2",
+      "score": 1.0
+    },
+    {
+      "id": 47,
+      "page": 60,
+      "verse_key": "9:117",
+      "score": 1.0
+    },
+    {
+      "id": 48,
+      "page": 61,
+      "verse_key": "16:97",
+      "score": 1.0
+    },
+    {
+      "id": 49,
+      "page": 62,
+      "verse_key": "95:4",
+      "score": 1.0
+    },
+    {
+      "id": 50,
+      "page": 63,
+      "verse_key": "21:37",
+      "score": 1.0
+    },
+    {
+      "id": 51,
+      "page": 64,
+      "verse_key": "11:40",
+      "score": 1.0
+    },
+    {
+      "id": 52,
+      "page": 65,
+      "verse_key": "16:125",
+      "score": 1.0
+    },
+    {
+      "id": 53,
+      "page": 66,
+      "verse_key": "9:43",
+      "score": 1.0
+    },
+    {
+      "id": 54,
+      "page": 67,
+      "verse_key": "3:120",
+      "score": 1.0
+    },
+    {
+      "id": 55,
+      "page": 68,
+      "verse_key": "3:185,57:20",
+      "score": 1.0
+    },
+    {
+      "id": 56,
+      "page": 69,
+      "verse_key": "54:10",
+      "score": 1.0
+    },
+    {
+      "id": 57,
+      "page": 70,
+      "verse_key": "2:83",
+      "score": 1.0
+    },
+    {
+      "id": 58,
+      "page": 71,
+      "verse_key": "5:85",
+      "score": 1.0
+    },
+    {
+      "id": 59,
+      "page": 72,
+      "verse_key": "12:5",
+      "score": 1.0
+    },
+    {
+      "id": 60,
+      "page": 73,
+      "verse_key": "99:4",
+      "score": 1.0
+    },
+    {
+      "id": 61,
+      "page": 74,
+      "verse_key": "11:66",
+      "score": 1.0
+    },
+    {
+      "id": 62,
+      "page": 75,
+      "verse_key": "34:10",
+      "score": 1.0
+    },
+    {
+      "id": 63,
+      "page": 76,
+      "verse_key": "28:14",
+      "score": 1.0
+    },
+    {
+      "id": 64,
+      "page": 77,
+      "verse_key": "10:72,11:29,34:47",
+      "score": 1.0
+    },
+    {
+      "id": 65,
+      "page": 78,
+      "verse_key": "6:59",
+      "score": 1.0
+    },
+    {
+      "id": 66,
+      "page": 79,
+      "verse_key": "89:24",
+      "score": 1.0
+    },
+    {
+      "id": 67,
+      "page": 80,
+      "verse_key": "31:34",
+      "score": 1.0
+    },
+    {
+      "id": 68,
+      "page": 81,
+      "verse_key": "3:153",
+      "score": 1.0
+    },
+    {
+      "id": 69,
+      "page": 82,
+      "verse_key": "2:286",
+      "score": 1.0
+    },
+    {
+      "id": 70,
+      "page": 83,
+      "verse_key": "37:143,37:144",
+      "score": 1.0
+    },
+    {
+      "id": 71,
+      "page": 84,
+      "verse_key": "12:18,12:83",
+      "score": 1.0
+    },
+    {
+      "id": 72,
+      "page": 85,
+      "verse_key": "76:12",
+      "score": 1.0
+    },
+    {
+      "id": 73,
+      "page": 86,
+      "verse_key": "20:55",
+      "score": 1.0
+    },
+    {
+      "id": 74,
+      "page": 87,
+      "verse_key": "15:97",
+      "score": 1.0
+    },
+    {
+      "id": 75,
+      "page": 89,
+      "verse_key": "12:77",
+      "score": 1.0
+    },
+    {
+      "id": 76,
+      "page": 90,
+      "verse_key": "36:76",
+      "score": 1.0
+    },
+    {
+      "id": 77,
+      "page": 91,
+      "verse_key": "3:165",
+      "score": 1.0
+    },
+    {
+      "id": 78,
+      "page": 92,
+      "verse_key": "17:25",
+      "score": 1.0
+    },
+    {
+      "id": 79,
+      "page": 93,
+      "verse_key": "12:86",
+      "score": 1.0
+    },
+    {
+      "id": 80,
+      "page": 94,
+      "verse_key": "2:152",
+      "score": 1.0
+    },
+    {
+      "id": 81,
+      "page": 95,
+      "verse_key": "12:87",
+      "score": 1.0
+    },
+    {
+      "id": 82,
+      "page": 96,
+      "verse_key": "20:52",
+      "score": 1.0
+    },
+    {
+      "id": 83,
+      "page": 99,
+      "verse_key": "7:10,23:78,32:9,67:23",
+      "score": 1.0
+    },
+    {
+      "id": 84,
+      "page": 100,
+      "verse_key": "11:114",
+      "score": 1.0
+    },
+    {
+      "id": 85,
+      "page": 101,
+      "verse_key": "28:24",
+      "score": 1.0
+    },
+    {
+      "id": 86,
+      "page": 102,
+      "verse_key": "12:92",
+      "score": 1.0
+    },
+    {
+      "id": 87,
+      "page": 103,
+      "verse_key": "2:237",
+      "score": 1.0
+    },
+    {
+      "id": 88,
+      "page": 104,
+      "verse_key": "18:71",
+      "score": 1.0
+    },
+    {
+      "id": 89,
+      "page": 106,
+      "verse_key": "28:10",
+      "score": 1.0
+    },
+    {
+      "id": 90,
+      "page": 107,
+      "verse_key": "20:36",
+      "score": 1.0
+    },
+    {
+      "id": 91,
+      "page": 108,
+      "verse_key": "12:101",
+      "score": 1.0
+    },
+    {
+      "id": 92,
+      "page": 109,
+      "verse_key": "10:3,10:31,13:2,32:5",
+      "score": 1.0
+    },
+    {
+      "id": 93,
+      "page": 110,
+      "verse_key": "18:82",
+      "score": 1.0
+    },
+    {
+      "id": 94,
+      "page": 111,
+      "verse_key": "5:28,8:48,59:16",
+      "score": 1.0
+    },
+    {
+      "id": 95,
+      "page": 113,
+      "verse_key": "2:286",
+      "score": 1.0
+    },
+    {
+      "id": 96,
+      "page": 115,
+      "verse_key": "28:25",
+      "score": 1.0
+    },
+    {
+      "id": 97,
+      "page": 117,
+      "verse_key": "61:8",
+      "score": 1.0
+    },
+    {
+      "id": 98,
+      "page": 119,
+      "verse_key": "27:22",
+      "score": 1.0
+    },
+    {
+      "id": 99,
+      "page": 120,
+      "verse_key": "12:15",
+      "score": 1.0
+    },
+    {
+      "id": 100,
+      "page": 121,
+      "verse_key": "2:229",
+      "score": 1.0
+    },
+    {
+      "id": 101,
+      "page": 122,
+      "verse_key": "103:3",
+      "score": 1.0
+    },
+    {
+      "id": 102,
+      "page": 123,
+      "verse_key": "19:85",
+      "score": 1.0
+    },
+    {
+      "id": 103,
+      "page": 124,
+      "verse_key": "28:7",
+      "score": 1.0
+    },
+    {
+      "id": 104,
+      "page": 127,
+      "verse_key": "26:54",
+      "score": 1.0
+    },
+    {
+      "id": 105,
+      "page": 128,
+      "verse_key": "3:140",
+      "score": 1.0
+    },
+    {
+      "id": 106,
+      "page": 131,
+      "verse_key": "12:86",
+      "score": 1.0
+    },
+    {
+      "id": 107,
+      "page": 135,
+      "verse_key": "19:45",
+      "score": 1.0
+    },
+    {
+      "id": 108,
+      "page": 136,
+      "verse_key": "51:50",
+      "score": 1.0
+    },
+    {
+      "id": 109,
+      "page": 137,
+      "verse_key": "9:46",
+      "score": 1.0
+    },
+    {
+      "id": 110,
+      "page": 138,
+      "verse_key": "31:33,35:5",
+      "score": 1.0
+    },
+    {
+      "id": 111,
+      "page": 139,
+      "verse_key": "39:22",
+      "score": 1.0
+    },
+    {
+      "id": 112,
+      "page": 140,
+      "verse_key": "29:60",
+      "score": 1.0
+    },
+    {
+      "id": 113,
+      "page": 141,
+      "verse_key": "3:8",
+      "score": 1.0
+    },
+    {
+      "id": 114,
+      "page": 142,
+      "verse_key": "67:12",
+      "score": 1.0
+    },
+    {
+      "id": 115,
+      "page": 143,
+      "verse_key": "27:44",
+      "score": 1.0
+    },
+    {
+      "id": 116,
+      "page": 144,
+      "verse_key": "18:14",
+      "score": 1.0
+    },
+    {
+      "id": 117,
+      "page": 145,
+      "verse_key": "18:49",
+      "score": 1.0
+    },
+    {
+      "id": 118,
+      "page": 146,
+      "verse_key": "19:25",
+      "score": 1.0
+    },
+    {
+      "id": 119,
+      "page": 147,
+      "verse_key": "19:23",
+      "score": 1.0
+    },
+    {
+      "id": 120,
+      "page": 148,
+      "verse_key": "19:24",
+      "score": 1.0
+    },
+    {
+      "id": 121,
+      "page": 149,
+      "verse_key": "23:111",
+      "score": 1.0
+    },
+    {
+      "id": 122,
+      "page": 150,
+      "verse_key": "38:35",
+      "score": 1.0
+    },
+    {
+      "id": 123,
+      "page": 153,
+      "verse_key": "21:60",
+      "score": 1.0
+    },
+    {
+      "id": 124,
+      "page": 154,
+      "verse_key": "12:18",
+      "score": 1.0
+    },
+    {
+      "id": 125,
+      "page": 155,
+      "verse_key": "33:37",
+      "score": 1.0
+    },
+    {
+      "id": 126,
+      "page": 162,
+      "verse_key": "9:40",
+      "score": 1.0
+    },
+    {
+      "id": 127,
+      "page": 163,
+      "verse_key": "28:12",
+      "score": 1.0
+    },
+    {
+      "id": 128,
+      "page": 164,
+      "verse_key": "18:77",
+      "score": 1.0
+    },
+    {
+      "id": 129,
+      "page": 172,
+      "verse_key": "96:1",
+      "score": 1.0
+    },
+    {
+      "id": 130,
+      "page": 176,
+      "verse_key": "12:20",
+      "score": 1.0
+    },
+    {
+      "id": 131,
+      "page": 177,
+      "verse_key": "20:68",
+      "score": 1.0
+    },
+    {
+      "id": 132,
+      "page": 178,
+      "verse_key": "21:87",
+      "score": 1.0
+    },
+    {
+      "id": 133,
+      "page": 180,
+      "verse_key": "3:36",
+      "score": 1.0
+    },
+    {
+      "id": 134,
+      "page": 184,
+      "verse_key": "12:24",
+      "score": 1.0
+    },
+    {
+      "id": 135,
+      "page": 188,
+      "verse_key": "2:35",
+      "score": 1.0
+    },
+    {
+      "id": 136,
+      "page": 190,
+      "verse_key": "11:6",
+      "score": 1.0
+    },
+    {
+      "id": 137,
+      "page": 191,
+      "verse_key": "6:38,11:6",
+      "score": 1.0
+    },
+    {
+      "id": 138,
+      "page": 192,
+      "verse_key": "33:69",
+      "score": 1.0
+    },
+    {
+      "id": 139,
+      "page": 194,
+      "verse_key": "2:222",
+      "score": 1.0
+    },
+    {
+      "id": 140,
+      "page": 197,
+      "verse_key": "31:33,35:5",
+      "score": 1.0
+    },
+    {
+      "id": 141,
+      "page": 198,
+      "verse_key": "2:3",
+      "score": 1.0
+    },
+    {
+      "id": 142,
+      "page": 200,
+      "verse_key": "28:9",
+      "score": 1.0
+    },
+    {
+      "id": 143,
+      "page": 202,
+      "verse_key": "2:67",
+      "score": 1.0
+    },
+    {
+      "id": 144,
+      "page": 206,
+      "verse_key": "20:67,20:68",
+      "score": 1.0
+    },
+    {
+      "id": 145,
+      "page": 208,
+      "verse_key": "27:56",
+      "score": 1.0
+    },
+    {
+      "id": 146,
+      "page": 210,
+      "verse_key": "18:34",
+      "score": 1.0
+    },
+    {
+      "id": 147,
+      "page": 212,
+      "verse_key": "18:18",
+      "score": 1.0
+    },
+    {
+      "id": 148,
+      "page": 213,
+      "verse_key": "4:19",
+      "score": 1.0
+    },
+    {
+      "id": 149,
+      "page": 215,
+      "verse_key": "32:7",
+      "score": 1.0
+    },
+    {
+      "id": 150,
+      "page": 217,
+      "verse_key": "28:83",
+      "score": 1.0
+    },
+    {
+      "id": 151,
+      "page": 221,
+      "verse_key": "29:5",
+      "score": 1.0
+    },
+    {
+      "id": 152,
+      "page": 222,
+      "verse_key": "4:41",
+      "score": 1.0
+    },
+    {
+      "id": 153,
+      "page": 225,
+      "verse_key": "74:31",
+      "score": 1.0
+    },
+    {
+      "id": 154,
+      "page": 227,
+      "verse_key": "12:32",
+      "score": 1.0
+    },
+    {
+      "id": 155,
+      "page": 230,
+      "verse_key": "3:6",
+      "score": 1.0
+    },
+    {
+      "id": 156,
+      "page": 232,
+      "verse_key": "15:97",
+      "score": 1.0
+    },
+    {
+      "id": 157,
+      "page": 234,
+      "verse_key": "4:145",
+      "score": 1.0
+    },
+    {
+      "id": 158,
+      "page": 236,
+      "verse_key": "7:172",
+      "score": 1.0
+    },
+    {
+      "id": 159,
+      "page": 242,
+      "verse_key": "9:31",
+      "score": 1.0
+    },
+    {
+      "id": 160,
+      "page": 245,
+      "verse_key": "18:16",
+      "score": 1.0
+    },
+    {
+      "id": 161,
+      "page": 247,
+      "verse_key": "11:44",
+      "score": 1.0
+    },
+    {
+      "id": 162,
+      "page": 249,
+      "verse_key": "2:216",
+      "score": 1.0
+    },
+    {
+      "id": 163,
+      "page": 252,
+      "verse_key": "12:77",
+      "score": 1.0
+    },
+    {
+      "id": 164,
+      "page": 256,
+      "verse_key": "30:21",
+      "score": 1.0
+    },
+    {
+      "id": 165,
+      "page": 258,
+      "verse_key": "21:68",
+      "score": 1.0
+    },
+    {
+      "id": 166,
+      "page": 260,
+      "verse_key": "20:97",
+      "score": 1.0
+    },
+    {
+      "id": 167,
+      "page": 263,
+      "verse_key": "20:95,20:96,20:97",
+      "score": 1.0
+    },
+    {
+      "id": 168,
+      "page": 272,
+      "verse_key": "7:154",
+      "score": 1.0
+    },
+    {
+      "id": 169,
+      "page": 273,
+      "verse_key": "29:48",
+      "score": 1.0
+    },
+    {
+      "id": 170,
+      "page": 276,
+      "verse_key": "12:2",
+      "score": 1.0
+    },
+    {
+      "id": 171,
+      "page": 280,
+      "verse_key": "20:71",
+      "score": 1.0
+    },
+    {
+      "id": 172,
+      "page": 282,
+      "verse_key": "21:77",
+      "score": 1.0
+    },
+    {
+      "id": 173,
+      "page": 284,
+      "verse_key": "37:65",
+      "score": 1.0
+    }
+  ]
+}
