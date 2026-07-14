@@ -31,6 +31,8 @@ scripts/
 - `quran_imlaei.json`: Imlaei Quran text used for quotation matching.
 - `quran_uthmani.json`: Uthmani Quran text used for verified replacement.
 
+The converter removes only known, full-line extraction annotations before grouping pages into reflections. It records every removed annotation and its page in `messages_verification.json`, and verification fails if any forbidden annotation reaches the generated entries.
+
 ## Usage
 
 Run these commands from the project root.
@@ -50,6 +52,8 @@ python scripts/convert_quran_to_uthmani.py data/messages.json data/quran_imlaei.
 ```
 
 The script stops when a quotation cannot be verified or its match is below the accepted confidence threshold, rather than guessing a reference.
+
+Run `python run_tests.py` to rebuild the complete pipeline in a temporary directory and verify that both `messages.json` and its verification report match the canonical files byte for byte.
 
 ## Developer
 
@@ -93,6 +97,8 @@ scripts/
 - `quran_imlaei.json`: قاعدة النص القرآني الإملائي المستخدمة للمطابقة.
 - `quran_uthmani.json`: قاعدة النص القرآني العثماني المستخدمة للاستبدال.
 
+يحذف المحوّل شروح أداة الاستخراج المعروفة حين تطابق سطرًا كاملًا فقط، قبل ضم الصفحات إلى التأملات. ويسجل كل عبارة محذوفة ورقم صفحتها في `messages_verification.json`، ويُخفق التحقق إن تسربت عبارة محظورة إلى السجلات الناتجة.
+
 ## التشغيل
 
 شغّل الأوامر التالية من جذر المشروع.
@@ -112,6 +118,8 @@ python scripts/convert_quran_to_uthmani.py data/messages.json data/quran_imlaei.
 ```
 
 يتوقف السكربت عند وجود اقتباس غير موثّق أو مطابقة تقل درجتها عن الحد المعتمد، بدلًا من تخمين المرجع.
+
+يشغّل الأمر `python run_tests.py` مسار البناء الكامل داخل مجلد مؤقت، ثم يتحقق من مطابقة `messages.json` وتقرير التحقق للملفين المرجعيين بايتًا بايتًا.
 
 ## المطور
 
