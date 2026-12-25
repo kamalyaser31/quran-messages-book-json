@@ -2,6 +2,8 @@
 
 The messages of the Arabic book **Messages from the Quran** (رسائل من القرآن) by Adham Sharqawi: 198 messages in book order. The file is built from the book text by a script, and every verse is checked against the Madinah Mushaf.
 
+**Browse it before you download:** <https://kamalyaser31.github.io/quran-messages-book-json/>
+
 ## Files
 
 | Path | Content |
@@ -12,6 +14,7 @@ The messages of the Arabic book **Messages from the Quran** (رسائل من ا�
 | `sources/` | The mushaf text and the King Fahd Complex package, including its font |
 | `data/corrections.json` | Corrections and references the script applies |
 | `data/quote-review.json` | Quran quotes that do not match the mushaf letter for letter |
+| `index.html`, `site/` | The browsing page; `app.js` and `style.css` are identical in the three repositories |
 | `scripts/` | `build.py` builds the data, `check.py` checks it |
 | `longest verses.md` | Table of the longest records, also built by the script |
 
@@ -81,6 +84,8 @@ Do not edit the JSON by hand: correct the book text or `data/corrections.json`, 
 
 تأملات كتاب **رسائل من القرآن** لأدهم شرقاوي: 198 رسالة بترتيب الكتاب. يبني السكربت الملف من نص الكتاب، وتُفحص كل آية على نص مصحف المدينة.
 
+**تصفح البيانات قبل تنزيلها:** <https://kamalyaser31.github.io/quran-messages-book-json/>
+
 ## الملفات
 
 | المسار | المحتوى |
@@ -91,6 +96,7 @@ Do not edit the JSON by hand: correct the book text or `data/corrections.json`, 
 | `sources/` | نص المصحف وحزمة مجمع الملك فهد، وفيها الخط |
 | `data/corrections.json` | التصحيحات والمراجع التي يطبقها السكربت |
 | `data/quote-review.json` | اقتباسات قرآنية لا تطابق المصحف حرفيًّا |
+| `index.html` و`site/` | صفحة التصفح، وملفا `app.js` و`style.css` واحد في المستودعات الثلاثة |
 | `scripts/` | `build.py` للبناء، و`check.py` للفحص |
 | `longest verses.md` | جدول بأطول السجلات، يبنيه السكربت أيضًا |
 

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-book="messages" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رسائل من القرآن: تصفح البيانات وتنزيلها بصيغة JSON</title>
+<meta name="description" content="رسائل أدبية تنطلق من آيات القرآن الكريم. تصفحها بترتيب الكتاب أو بالآية، ثم نزّل البيانات واستعملها في تطبيقك.">
+<link rel="canonical" href="https://kamalyaser31.github.io/quran-messages-book-json/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="رسائل من القرآن: بيانات الكتاب بصيغة JSON">
+<meta property="og:description" content="رسائل أدبية تنطلق من آيات القرآن الكريم. تصفحها بترتيب الكتاب أو بالآية، ثم نزّل البيانات واستعملها في تطبيقك.">
+<meta property="og:url" content="https://kamalyaser31.github.io/quran-messages-book-json/">
+<meta property="og:image" content="https://kamalyaser31.github.io/quran-messages-book-json/site/og.png">
+<meta property="og:image:alt" content="رسائل من القرآن">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/icon.svg" type="image/svg+xml">
+<link rel="preload" href="site/fonts/UthmanicHafs-v-3.0.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="site/style.css">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch{}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')})()</script>
+</head>
+<body>
+<a class="skip" href="#view">انتقل إلى النص</a>
+<header class="top wrap">
+  <div class="bar">
+    <nav aria-label="الكتب"><ul class="books"><li><a href="https://kamalyaser31.github.io/afyaa-al-wahy-json/">أفياء الوحي</a></li><li><a href="https://kamalyaser31.github.io/quran-messages-book-json/" aria-current="page">رسائل من القرآن</a></li><li><a href="https://kamalyaser31.github.io/hidayat-alquran/">هدايات القرآن الكريم</a></li></ul></nav>
+    <button type="button" id="theme">الوضع الداكن</button>
+  </div>
+  <div class="hero">
+    <div>
+      <h1>رسائل من القرآن</h1>
+      <p class="by">أدهم شرقاوي</p>
+      <p class="lead">رسائل أدبية تنطلق من آيات القرآن الكريم. تصفحها بترتيب الكتاب أو بالآية، ثم نزّل البيانات واستعملها في تطبيقك.</p>
+    </div>
+    <dl class="stats"><div><dt>رسالة</dt><dd>198</dd></div><div><dt>آية</dt><dd>177</dd></div></dl>
+  </div>
+</header>
+<main class="wrap">
+  <noscript><p class="panel msg">تحتاج هذه الصفحة إلى JavaScript. ويمكنك تنزيل البيانات من الروابط أدناه.</p></noscript>
+  <div class="layout">
+    <section class="pick panel" aria-labelledby="pick-title">
+      <h2 id="pick-title">اختر رسالة</h2>
+      <fieldset id="pick" disabled>
+          <legend class="sr">الاختيار والبحث</legend>
+          <fieldset class="modes"><legend class="sr">طريقة التصفح</legend><label><input type="radio" name="mode" value="record" checked><span>بالرسالة</span></label><label><input type="radio" name="mode" value="ayah"><span>بالآية</span></label></fieldset>
+          <div class="fields one" id="by-record"><div class="field"><label for="record">الرسالة</label><select id="record"></select></div></div>
+          <div class="fields" id="by-ayah" hidden><div class="field"><label for="surah">السورة</label><select id="surah"></select></div><div class="field"><label for="ayah">الآية</label><select id="ayah"></select></div></div>
+          <div class="steps"><button type="button" id="prev">السابقة</button><button type="button" id="next">التالية</button><button type="button" id="random">عشوائية</button></div>
+          <form class="find" id="search" role="search">
+            <label for="q">ابحث في الكتاب</label>
+            <div class="row"><input type="search" id="q" autocomplete="off" enterkeyhint="search" aria-describedby="found"><button class="primary">بحث</button></div>
+            <p class="note" id="found" role="status">البحث لا يتأثر بالتشكيل.</p>
+          </form>
+          <ul class="hits" id="hits" role="list" aria-label="نتائج البحث"></ul>
+          <button type="button" id="more" hidden>المزيد من النتائج</button>
+      </fieldset>
+    </section>
+    <div>
+      <p class="sr" id="status" role="status"></p>
+      <div class="view" id="view" tabindex="-1"><div class="panel msg"><p>جارٍ التحميل…</p></div></div>
+    </div>
+  </div>
+  <section class="block" aria-labelledby="dl-title">
+    <h2 id="dl-title">نزّل البيانات</h2>
+    <p>الملفات نفسها التي تقرأ منها هذه الصفحة.</p>
+    <ul class="files panel" role="list"><li><div><h3><code>quran-messages.json</code></h3><p class="note">الكتاب كاملاً، 309 كيلوبايت</p></div><a class="btn primary" href="json/quran-messages.json" download>تنزيل الكتاب</a></li><li><div><h3><code>schema.json</code></h3><p class="note">وصف الحقول بصيغة JSON Schema، وهو واحد في الكتب الثلاثة</p></div><a class="btn" href="schema.json" download>تنزيل المخطط</a></li></ul>
+  </section>
+  <section class="block" aria-labelledby="use-title">
+    <h2 id="use-title">استعملها في تطبيقك</h2>
+    <div class="use">
+      <div class="panel"><div class="head"><h3>مثال بلغة JavaScript</h3><button type="button" id="copy-sample" aria-label="نسخ المثال">نسخ</button></div><p class="note">يتغير المثال مع ما تختاره في الأعلى.</p><pre id="sample" tabindex="0" role="region" aria-label="مثال بلغة JavaScript"></pre></div>
+      <div class="panel"><h3>حقول السجل</h3><dl class="tbl"><div><dt><code>reference</code></dt><dd>مرجع الآية، مثل <code>2:255</code>، أو مدى آيات، أو <code>null</code> إذا لم تكن في الرسالة آية</dd></div><div><dt><code>ayahs</code></dt><dd>قائمة الآيات بنص المصحف. استعمل <code>ayah_key</code> للربط ببياناتك</dd></div><div><dt><code>reflections</code></dt><dd>نص الرسالة، في قائمة من عنصر واحد</dd></div><div><dt><code>pages</code></dt><dd>رقم الصفحة المطبوع</dd></div><div><dt><code>id</code></dt><dd>رقم تسلسلي قد يتغير، فلا تربط به</dd></div></dl></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <p>نص الآيات من مصحف المدينة برواية حفص، إصدار مجمع الملك فهد 3.0، عن طريق <a href="https://github.com/quran-ws/quran-text">quran-text</a>.</p>
+  <p>إعداد كمال ياسر. <a href="https://github.com/kamalyaser31/quran-messages-book-json">المستودع على GitHub</a>، <a href="https://github.com/kamalyaser31/quran-messages-book-json/issues/new">أبلغ عن خطأ</a>، <a href="https://t.me/kamalyaser31">تواصل على Telegram</a>.</p>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="site/config.js"></script>
+<script src="site/app.js"></script>
+</body>
+</html>
