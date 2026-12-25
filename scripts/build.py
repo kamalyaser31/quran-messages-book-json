@@ -51,6 +51,20 @@ def parse(pages, layout):
     return items
 
 
+def join_pages(item, layout):
+    """نص الرسالة الممتدة على صفحات. نهاية الصفحة ليست فقرة جديدة إلا بعد جملة تامة أو قبل عنوان."""
+    text = item["texts"][0]
+    for page, following in zip(item["pages"], item["texts"][1:]):
+        if page in layout["sentences_split_by_page_end"]:
+            text += " "
+        elif re.search(r'[.!؟…:"”»﴾]$', text) or following.startswith("الدرس"):
+            text += "\n\n"
+        else:
+            text += "\n"
+        text += following
+    return text
+
+
 def link(quote, quran, only=None):
     """المرجع والآيات. والعبارة المتكررة بلفظها في آيات متفرقة تُذكر مواضعها كلها."""
     parts, ayahs = segments(quote), []
@@ -81,7 +95,7 @@ def build():
         reference, ayahs = link(item["quote"], quran, overrides.pop(item["pages"][0], None)) if item["quote"] else (None, [])
         near = [a["ayah_key"] for a in ayahs]
         printed = [p - OFFSET for p in item["pages"]]
-        text = requote("\n\n".join(item["texts"]), quran, near, review, {"page": printed[0], "ayah_keys": near})
+        text = requote(join_pages(item, corrections["layout"]), quran, near, review, {"page": printed[0], "ayah_keys": near})
         records.append({"id": len(records) + 1, "reference": reference, "ayahs": ayahs,
                         "word_meanings": [], "reflections": [text], "pages": printed})
     if overrides:

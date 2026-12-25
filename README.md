@@ -46,6 +46,7 @@ The messages of the Arabic book **Messages from the Quran** (رسائل من ا�
 - `pages`: printed page numbers. The PDF page number is one higher. Page numbers in `data/corrections.json` and in the `--- Page N ---` lines are PDF pages.
 - `id`: a serial number inside this file only. Use `ayah_key` to link with other data.
 - 24 messages do not open with a verse: their `reference` is `null` and `ayahs` is empty.
+- Line breaks in `reflections` follow the author's lines. A sentence that was split only because the printed line or page ended is joined.
 - Eight decorative pages that repeat lines from the messages are left out.
 - `print_slips` in `data/corrections.json` lists ten misprints in the book and the wording kept here.
 
@@ -124,6 +125,7 @@ Do not edit the JSON by hand: correct the book text or `data/corrections.json`, 
 - **`pages`**: أرقام الصفحات المطبوعة. ورقمها في ملف PDF يزيد واحدًا. أما `data/corrections.json` وفواصل `--- Page N ---` فبأرقام ملف PDF.
 - **`id`**: رقم تسلسلي داخل هذا الملف فقط. استخدم `ayah_key` للربط ببيانات أخرى.
 - **24 رسالة** لا تبدأ بآية، فيكون فيها `reference` بقيمة `null` و`ayahs` فارغة.
+- **أسطر `reflections`** هي أسطر المؤلف. أما الجملة التي قُطعت لانتهاء السطر أو الصفحة في الطباعة فقد وُصلت.
 - ثماني صفحات زخرفية تكرر عبارات من الرسائل، فلم تدخل في البيانات.
 - **`print_slips`** في `data/corrections.json`: عشرة أخطاء مطبعية في الكتاب، والصيغة المعتمدة هنا.
 
