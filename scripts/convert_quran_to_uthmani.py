@@ -56,7 +56,11 @@ def uthmani_excerpt(
         raise ValueError(
             f"Uthmani alignment below threshold for {verse_key}: {coverage:.3f}"
         )
-    return verse_text[positions[start] : positions[end - 1] + 1].strip()
+    stop = positions[end - 1] + 1
+    # Keep the marks written on the last letter (harakat, madda, small waw/ya).
+    while stop < len(verse_text) and converter.ARABIC_MARKS.match(verse_text[stop]):
+        stop += 1
+    return verse_text[positions[start] : stop].strip()
 
 
 def uthmani_quote(
