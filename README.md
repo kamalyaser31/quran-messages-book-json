@@ -1,38 +1,71 @@
 # Messages from the Quran — Book Reflections in JSON
 
-A project for extracting and organizing the reflections from **Messages from the Quran** into structured JSON, linking them with verified Quran references.
+The messages of the Arabic book **Messages from the Quran** (رسائل من القرآن) by Adham Sharqawi: 198 messages in book order. The file is built from the book text by a script, and every verse is checked against the Madinah Mushaf.
 
-> [!IMPORTANT]
-> The scripts included in this repository are for **reference and guidance only**. They do not reproduce the final files exactly, as the final data has been manually reviewed and corrected after the initial conversion.
+## Files
 
-## Project Structure
+| Path | Content |
+| --- | --- |
+| `json/quran-messages.json` | The book data |
+| `schema.json` | JSON Schema, identical in the three book repositories |
+| `book/` | The book: PDF, Markdown and Word |
+| `sources/` | The mushaf text and the King Fahd Complex package, including its font |
+| `data/corrections.json` | Corrections and references the script applies |
+| `data/quote-review.json` | Quran quotes that do not match the mushaf letter for letter |
+| `scripts/` | `build.py` builds the data, `check.py` checks it |
+| `longest verses.md` | Table of the longest records, also built by the script |
 
-```text
-book/
-  messages.pdf
-  messages.md
-  messages.docx
+## Record
 
-scripts/
-  convert_book_to_json.py
-  convert_quran_to_uthmani.py
-  run_tests.py
-
-longest verses.md
-messages.json
+```json
+{
+  "id": 3,
+  "reference": "11:114",
+  "ayahs": [
+    {
+      "ayah_key": "11:114",
+      "surah_number": 11,
+      "ayah_number": 114,
+      "text": "إِنَّ ٱلۡحَسَنَٰتِ يُذۡهِبۡنَ ٱلسَّيِّـَٔاتِ",
+      "is_complete": false
+    }
+  ],
+  "word_meanings": [],
+  "reflections": [
+    "…"
+  ],
+  "pages": [
+    10
+  ]
+}
 ```
 
-## Main Files
+- `reference`: `"2:255"`, a range `"75:22-23"`, separate verses `"12:18;12:83"`, or `null`.
+- `is_complete`: `false` when the book quotes only part of the verse. `text` is then that part.
+- `word_meanings`: always empty here. It is kept so the three repositories share one schema.
+- `pages`: printed page numbers. The PDF page number is one higher. Page numbers in `data/corrections.json` and in the `--- Page N ---` lines are PDF pages.
+- `id`: a serial number inside this file only. Use `ayah_key` to link with other data.
+- 24 messages do not open with a verse: their `reference` is `null` and `ayahs` is empty.
+- Eight decorative pages that repeat lines from the messages are left out.
+- `print_slips` in `data/corrections.json` lists ten misprints in the book and the wording kept here.
 
-- `messages.json`: The final, verified book reflections. Each record contains `id`, `verse`, `reflection`, and `reference`. Messages that do not open with a verse have an empty `verse` and `reference`.
-- `longest verses.md`: A summary table of the longest reflections and their page ranges.
+## Quran text
 
-## Reference Scripts
+Hafs from Asim, Kufi verse numbering: King Fahd Complex text, version 3.0, obtained from [quran-text](https://github.com/quran-ws/quran-text). The version and SHA-256 fingerprints are in the `quran_text` object of the JSON. Display it with the font in `sources/UthmanicHafs-v-3.0.zip`; some marks may look wrong in other fonts.
 
-The scripts in the `scripts/` directory were used during the initial processing pipeline. They are kept for archival and reference purposes and should not be relied upon to rebuild the final production JSON:
-- `convert_book_to_json.py`: Initial parser for extracting reflections.
-- `convert_quran_to_uthmani.py`: Script for converting Quran text to Uthmani script.
-- `run_tests.py`: Unit tests for initial verification pipeline.
+## Build and check
+
+```bash
+pip install jsonschema
+python scripts/build.py
+python scripts/check.py
+```
+
+Do not edit the JSON by hand: correct the book text or `data/corrections.json`, then rebuild. The check fails if the JSON differs from the build output, if a verse differs from the mushaf, or if a letter of the book is missing or added.
+
+## Changed from the old format
+
+`messages.json` was replaced by `json/quran-messages.json`, with new field names and serial numbers. The old file remains in the Git history.
 
 ## Developer
 
@@ -43,41 +76,74 @@ The scripts in the `scripts/` directory were used during the initial processing 
 
 ---
 
-# رسائل من القرآن — تدبرات الكتاب في ملف JSON
+# رسائل من القرآن — تأملات الكتاب في ملف JSON
 
-مشروع يحتوي على تأملات وتدبرات كتاب **رسائل من القرآن** مستخرجة ومنظمة في ملف JSON منسق مع ربطها بمراجع الآيات القرآنية الموثقة.
+تأملات كتاب **رسائل من القرآن** لأدهم شرقاوي: 198 رسالة بترتيب الكتاب. يبني السكربت الملف من نص الكتاب، وتُفحص كل آية على نص مصحف المدينة.
 
-> [!IMPORTANT]
-> السكربتات المرفقة في هذا المشروع هي **للاستدلال والدراسة فقط**، ولا تؤدي إلى إعادة إنتاج الملفات النهائية الصحيحة؛ إذ خضعت البيانات النهائية للمراجعة والتصحيح اليدوي اللاحق.
+## الملفات
 
-## هيكل المشروع
+| المسار | المحتوى |
+| --- | --- |
+| `json/quran-messages.json` | بيانات الكتاب |
+| `schema.json` | مخطط JSON Schema، وهو واحد في مستودعات الكتب الثلاثة |
+| `book/` | الكتاب: PDF وMarkdown وWord |
+| `sources/` | نص المصحف وحزمة مجمع الملك فهد، وفيها الخط |
+| `data/corrections.json` | التصحيحات والمراجع التي يطبقها السكربت |
+| `data/quote-review.json` | اقتباسات قرآنية لا تطابق المصحف حرفيًّا |
+| `scripts/` | `build.py` للبناء، و`check.py` للفحص |
+| `longest verses.md` | جدول بأطول السجلات، يبنيه السكربت أيضًا |
 
-```text
-book/
-  messages.pdf
-  messages.md
-  messages.docx
+## شكل السجل
 
-scripts/
-  convert_book_to_json.py
-  convert_quran_to_uthmani.py
-  run_tests.py
-
-longest verses.md
-messages.json
+```json
+{
+  "id": 3,
+  "reference": "11:114",
+  "ayahs": [
+    {
+      "ayah_key": "11:114",
+      "surah_number": 11,
+      "ayah_number": 114,
+      "text": "إِنَّ ٱلۡحَسَنَٰتِ يُذۡهِبۡنَ ٱلسَّيِّـَٔاتِ",
+      "is_complete": false
+    }
+  ],
+  "word_meanings": [],
+  "reflections": [
+    "…"
+  ],
+  "pages": [
+    10
+  ]
+}
 ```
 
-## الملفات الرئيسية
+- **`reference`**: آية `"2:255"`، أو مدى `"75:22-23"`، أو آيات متفرقة `"12:18;12:83"`، أو `null`.
+- **`is_complete`**: تكون `false` إذا اقتبس الكتاب جزءًا من الآية، ويكون `text` هو هذا الجزء.
+- **`word_meanings`**: فارغة دائمًا هنا، وبقيت لتوحيد المخطط بين المستودعات الثلاثة.
+- **`pages`**: أرقام الصفحات المطبوعة. ورقمها في ملف PDF يزيد واحدًا. أما `data/corrections.json` وفواصل `--- Page N ---` فبأرقام ملف PDF.
+- **`id`**: رقم تسلسلي داخل هذا الملف فقط. استخدم `ayah_key` للربط ببيانات أخرى.
+- **24 رسالة** لا تبدأ بآية، فيكون فيها `reference` بقيمة `null` و`ayahs` فارغة.
+- ثماني صفحات زخرفية تكرر عبارات من الرسائل، فلم تدخل في البيانات.
+- **`print_slips`** في `data/corrections.json`: عشرة أخطاء مطبعية في الكتاب، والصيغة المعتمدة هنا.
 
-- `messages.json`: تأملات الكتاب النهائية المعتمدة والمدققة، ويحتوي كل سجل على المعرّف، والآية، والتأمل، والمرجع. والرسائل التي لا تبدأ بآية يكون فيها `verse` و`reference` فارغين.
-- `longest verses.md`: جدول بأطول التأملات ونطاقات صفحاتها.
+## نص القرآن
 
-## السكربتات الاسترشادية
+رواية حفص عن عاصم، بالعدّ الكوفي: نص مجمع الملك فهد، الإصدار 3.0، عن طريق [quran-text](https://github.com/quran-ws/quran-text). والإصدار وبصمات SHA-256 في `quran_text` داخل ملف JSON. ويُعرض النص بالخط المرفق في `sources/UthmanicHafs-v-3.0.zip`، فقد لا تظهر بعض علاماته صحيحة في الخطوط الأخرى.
 
-السكربتات الموجودة في مجلد `scripts/` استُخدمت في مراحل المعالجة الأولية، وهي محفوظة هنا للاستدلال البرمجي بها فقط ولا يُعتمد عليها لإعادة بناء البيانات المعتمدة:
-- `convert_book_to_json.py`: المحلل الأولي لاستخراج التأملات من الكتاب.
-- `convert_quran_to_uthmani.py`: سكربت تحويل النصوص القرآنية إلى الرسم العثماني.
-- `run_tests.py`: اختبارات برمجية للتحقق من سلامة البناء الأولي.
+## البناء والفحص
+
+```bash
+pip install jsonschema
+python scripts/build.py
+python scripts/check.py
+```
+
+لا يُعدَّل JSON باليد: يُصحَّح نص الكتاب أو `data/corrections.json`، ثم يُعاد البناء. ويفشل الفحص إذا اختلف JSON عن ناتج البناء، أو اختلفت آية عن المصحف، أو زاد حرف من الكتاب أو نقص.
+
+## ما تغيّر عن الشكل القديم
+
+حلّ `json/quran-messages.json` محل `messages.json`، بأسماء حقول وأرقام تسلسلية جديدة. والملف القديم باقٍ في تاريخ Git.
 
 ## المطور
 
