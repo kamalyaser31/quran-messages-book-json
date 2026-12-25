@@ -24,7 +24,7 @@ messages.json
 
 ## Main Files
 
-- `messages.json`: The final, verified book reflections. Each record contains `id`, `verse`, `reflection`, and `reference`.
+- `messages.json`: The final, verified book reflections. Each record contains `id`, `verse`, `reflection`, and `reference`. Messages that do not open with a verse have an empty `verse` and `reference`.
 - `longest verses.md`: A summary table of the longest reflections and their page ranges.
 
 ## Reference Scripts
@@ -69,7 +69,7 @@ messages.json
 
 ## الملفات الرئيسية
 
-- `messages.json`: تأملات الكتاب النهائية المعتمدة والمدققة، ويحتوي كل سجل على المعرّف، والآية، والتأمل، والمرجع.
+- `messages.json`: تأملات الكتاب النهائية المعتمدة والمدققة، ويحتوي كل سجل على المعرّف، والآية، والتأمل، والمرجع. والرسائل التي لا تبدأ بآية يكون فيها `verse` و`reference` فارغين.
 - `longest verses.md`: جدول بأطول التأملات ونطاقات صفحاتها.
 
 ## السكربتات الاسترشادية
