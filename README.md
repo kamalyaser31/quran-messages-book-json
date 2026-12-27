@@ -57,6 +57,10 @@ The messages of the Arabic book **Messages from the Quran** (رسائل من ا�
 
 Hafs from Asim, Kufi verse numbering: King Fahd Complex text, version 3.0, obtained from [quran-text](https://github.com/quran-ws/quran-text). The version and SHA-256 fingerprints are in the `quran_text` object of the JSON. Display it with the font in `sources/UthmanicHafs-v-3.0.zip`; some marks may look wrong in other fonts.
 
+### Comparing with another text
+
+A letter-by-letter comparison with a Tanzil text reports differences that are only encoding. This text writes the tanween as `U+08F0`–`U+08F2` where Tanzil often has `U+064B`–`U+064D`, and the sukun as `U+06E1` where Tanzil has `U+0652`. Other marks, and some letters and spaces, differ too. Before comparing, remove the marks, the tatweel, the separate hamza and the spaces, and unify the forms of alef, yeh and waw. Tested against the Tanzil text from alquran.cloud, the 71 passages that hold a whole verse all match except 96:1, where that text puts the basmala inside the verse. The other 124 passages hold part of a verse (`is_complete` is `false`), so look for them inside the verse; all 124 are found there.
+
 ## Build and check
 
 ```bash
@@ -138,6 +142,10 @@ Do not edit the JSON by hand: correct the book text or `data/corrections.json`, 
 ## نص القرآن
 
 رواية حفص عن عاصم، بالعدّ الكوفي: نص مجمع الملك فهد، الإصدار 3.0، عن طريق [quran-text](https://github.com/quran-ws/quran-text). والإصدار وبصمات SHA-256 في `quran_text` داخل ملف JSON. ويُعرض النص بالخط المرفق في `sources/UthmanicHafs-v-3.0.zip`، فقد لا تظهر بعض علاماته صحيحة في الخطوط الأخرى.
+
+### المقارنة بنص آخر
+
+من قارن هذا النص بنص تنزيل حرفًا بحرف وجد فروقًا سببها الترميز وحده. فالتنوين هنا `U+08F0` إلى `U+08F2`، وكثيرًا ما يكون في تنزيل `U+064B` إلى `U+064D`، والسكون هنا `U+06E1` وهناك `U+0652`. وتختلف كذلك علامات أخرى وبعض الحروف والمسافات. فقبل المقارنة احذف العلامات والتطويل والهمزة المفردة والمسافات، ووحّد صور الألف والياء والواو. وقد جُرّب ذلك على نص تنزيل من alquran.cloud: المواضع التي فيها آية كاملة 71، وتطابقت كلها إلا 96:1، وقد أُدرجت فيها البسملة هناك. وبقية المواضع، وهي 124، فيها جزء من آية (`is_complete` قيمته `false`)، فابحث عن الجزء داخل الآية، وقد وُجدت كلها.
 
 ## البناء والفحص
 
