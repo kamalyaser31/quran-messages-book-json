@@ -5,7 +5,10 @@
   "type": "object",
   "properties": {
     "schema_version": {
-      "const": "1.0.0"
+      "enum": [
+        "1.0.0",
+        "1.1.0"
+      ]
     },
     "book": {
       "$ref": "#/$defs/book"
@@ -306,6 +309,11 @@
             "type": "string",
             "minLength": 1
           }
+        },
+        "reflections_at": {
+          "type": "string",
+          "pattern": "^[0-9]+:[0-9]+$",
+          "description": "في سجل بلا هدايات: ayah_key لأول آية في السجل الذي كُتبت فيه هداياته. حقل اختياري منذ 1.1.0"
         },
         "pages": {
           "type": "array",
